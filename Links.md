@@ -12,6 +12,8 @@ http://hs36.tistory.com/category/%EC%BF%BC%EB%93%9C%EC%BD%A5%ED%84%B02013 - 쿼�
 
 http://www.geekonthetop.com/?cat=197 - 쿼드콥터 블로그
 
+http://erutaso.tistory.com/category/%EC%9D%BC%EC%83%81%20! - SW 마에스트로 학생 블로그 
+
 ## 개발
 
 http://developer.android.com/tools/adk/index.html - ADK
@@ -21,6 +23,8 @@ https://kldp.org/node/116638 - 커널 프로세스 특정 코어 단독할당?
 https://groups.google.com/forum/#!topic/sysadminstudy/t9dBvajsPSk - linux에서 CPU Core per process 가능한가요?
 
 http://www.myservlab.com/104 - taskset 으로 프로세스사용제어
+
+http://ej5811.blog.me/80103358444 - 리눅스의 실시간 지원
 
 
 
