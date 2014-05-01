@@ -142,8 +142,9 @@ _**### 웅진이 대답 없어서 ㅅㄱ**_
 
  1. OpenCV
  1. Device Driver
- 1. C, Java, Javascript
- 1. html, css, jQuery, OpenGL
+ 1. C, Java,
+ 1. html5, CSS, Javascript, jQuery
+ 1. OpenGL 또는 WebGL
  1. Node.js
  1. 안드로이드 프로그래밍
  1. 리눅스 프로그래밍
