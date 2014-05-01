@@ -125,8 +125,10 @@
 # 4. 관련 기술
 
  1. OpenCV
- 1. 디바이스드라이버
- 1. C 또는 Node.js 서버
- 1. 쿼드콥터 호버링
- 1. Javascript, html, css, jQuery
- 1. 안드로이드 통신 어플리케이션
+ 1. Device Driver
+ 1. C, Java, Javascript
+ 1. html, css, jQuery, OpenGL
+ 1. Node.js
+ 1. 안드로이드 프로그래밍
+ 1. 리눅스 프로그래밍
+ 1. WIFI, Bluetooth
