@@ -8,7 +8,7 @@
 
 # 2. 프로젝트 내용
 
-그ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ림ㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁㅁ(좀 이쁘게 그리길 ㅡㅡ)
+![total concept](http://sky.pskorea.net/mpdrone/mpdrone_total_concept.JPG)
 
 [그림1 / 전체 시스템 구성도]
   
