@@ -10,7 +10,7 @@
 
 ![total concept](http://sky.pskorea.net/mpdrone/mpdrone_total_concept.JPG)
 
-[그림1 / 전체 시스템 개념도]
+[그림1 전체 시스템 개념도]
   
   본 프로젝트는 호스트 서버와 쿼드콥터, RC Car, 사용자 어플리케이션으로 구성한다. 
   
