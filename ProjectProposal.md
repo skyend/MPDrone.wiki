@@ -29,7 +29,8 @@
 
 [그림2 쿼드콥터 하드웨어/소프트웨어 세부 구성]
 
-[쿼드콥터 설계](QuadCopterSoftwareDesign)
+* [쿼드콥터 설계](QuadCopterSoftwareDesign)
+* [쿼드콥터 연구](QuadCopterResearch)
 
 ## 2.2.1 쿼드콥터 호버링
 
@@ -61,7 +62,8 @@
 
 [그림3 호스트서버 하드웨어/소프트웨어 세부 구성]
 
-[호스트서버 설계](HostServerSoftwareDesign)
+* [호스트서버 설계](HostServerSoftwareDesign)
+* [호스트서버 연구](HostServerResearch)
 
 ## 2.4 사용자 어플리케이션
 
