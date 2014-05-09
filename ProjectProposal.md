@@ -7,7 +7,7 @@
   프로젝트의 최종 목적은 쿼드콥터 비행에 성공하여 지상의 RC Car를 식별하고 이를 사용자에게 알리는 것에 목적이 있다. 이를 활용하여 고속도로나 도심 속 불법주차, 갓길운행 등 불법주행을 적발하는 기능을 수행할 수 있다.
 
 # 2. 프로젝트 내용
-
+![total concept](http://sky.pskorea.net/mpdrone/mpdrone_total_concept.JPG)
 ![total concept](http://sky.pskorea.net/mpdrone/mpdrone_total_concept.JPG)
 
 [그림1 전체 시스템 구성도]
