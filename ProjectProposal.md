@@ -35,7 +35,7 @@
 
   위 시스템을 쿼드콥터 프레임에 탑재하고 모터와 변속기, 프로펠러, 스키드를 프레임에 장착하여 쿼드콥터를 완성한다.
 
-![QC HW/SW ](http://i.imgur.com/UEyBObt.jpg)
+![QC HW/SW ](http://i.imgur.com/eJx1hOz.jpg)
 [그림2 쿼드콥터 하드웨어/소프트웨어 세부 구성]
 
 ***
