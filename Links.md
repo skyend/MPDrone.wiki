@@ -24,6 +24,7 @@ http://www.myservlab.com/104 - taskset 으로 프로세스사용제어
 
 http://ej5811.blog.me/80103358444 - 리눅스의 실시간 지원
 
+http://askubuntu.com/questions/72964/how-can-i-install-a-realtime-kernel - Ubuntu 에 RT Kernel 패치하기
 
 ## 상점
 
