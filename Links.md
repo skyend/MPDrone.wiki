@@ -35,3 +35,8 @@ http://artrobot.co.kr/ - ART robot
 http://www.mechasolution.com/shop/main/index.php - Mecha Solution
 
 http://tuningrc.co.kr/shop/shopbrand.html?xcode=228&type=X - 멀티콥터 쇼핑몰
+
+
+## 쿼드콥터 뉴스
+
+http://www.clien.net/cs2/bbs/board.php?bo_table=news&wr_id=1816997&page=0&page=0 - 피자배달 드론
